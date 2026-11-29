@@ -66,6 +66,8 @@ Explore vibrant palettes, gradients, colorful surfaces, atmospheric backgrounds,
 
 The book's 60/30/10 ratio suggests one dominant, supporting, and accent balance. Use it as a compositional option rather than a pass/fail percentage or a reason to restrict color. A vivid full surface or a concentrated accent can both create a strong focal point.
 
+For palette selection and material color changes, use [color-palettes.md](color-palettes.md), a separately sourced supplement. It connects authored shade families to semantic UI tokens, documents palette-specific contrast assumptions, and covers optional OKLCH generation. Judge the palette on actual content and component states, with readable foregrounds chosen for each fill.
+
 Review light and dark themes as separate compositions. Reassign semantic surface/text/border roles and verify their combinations; simply reversing a shade scale does not guarantee readable dark mode. Muted text, placeholders, hover styles, focus indicators, and selected states still need appropriate visibility. Use [accessibility.md](accessibility.md) for measured checks.
 
 **Useful enhancement:** build a distinctive surface and accent palette, introduce a gradient or tonal depth where it improves the composition, and map status labels to semantic tokens consistently. Check readability in each state.

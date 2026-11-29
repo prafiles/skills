@@ -28,6 +28,8 @@ Inspect the complete page composition and the local component contract: nested p
 
 Check relevant wide and narrow views, including the smallest supported width affected by the change. Exercise long labels and meaningful data; include applicable themes, reading direction, and expanded or selected states. Preserve essential values and context, usable controls, grouping, and scroll continuity. Check representative consumers of shared changes.
 
+When materially changing color, use [color-palettes.md](color-palettes.md) to check the affected semantic pairings in each applicable theme and state. Record representative measured foreground/background pairs alongside the rendered comparison; a new set of attractive swatches or a palette's accessibility description does not establish readable implemented components.
+
 ## Make motion reviewable
 
 For each existing or proposed motion treatment being evaluated, make its trigger, expressive contribution, visible change, choreography, timing/easing, and settled state concrete. Show the full-motion default in a playable implementation or recording when feel or choreography is part of the decision. Separately show the alternative with reduced motion explicitly requested. Do not substitute a written promise or static screenshot for an observable effect.

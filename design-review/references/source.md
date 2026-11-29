@@ -46,3 +46,9 @@ Evidence capture, severity labels, verification steps, and the review-versus-imp
 | Practice and accommodation | 61-76 | Entrance/exit consistency, loading sequences, frame pacing, and user control |
 
 These insights are synthesized in [motion.md](motion.md). Keep the 2017 tool references, timing examples, research claims, and browser capabilities in their historical context. In particular, the speculative reduced-motion query discussion (PDF p. 73) is superseded by the current CSS feature, and the flashing-frequency description (PDF p. 71) is not the current WCAG criterion. Use the linked standards in [accessibility.md](accessibility.md). Do not carry over claims that fades are universally safe, that unnoticed animation proves lower cognitive load, or that one frame-rate target guarantees smoothness. The book itself encourages testing and revisiting older research (PDF pp. 75-76).
+
+## CSS palette supplement
+
+Julia Evans's [Links to CSS colour palettes](https://jvns.ca/blog/2026/05/04/css-colour-palettes/) (May 4, 2026) prompted [color-palettes.md](color-palettes.md). Its main contribution here is the usefulness of reusable, authored shade scales independent of a CSS framework. The selection workflow, semantic-token examples, and verification steps are this skill's synthesis, not instructions attributed to Evans or either book. Her personal favorites do not prescribe the user's aesthetic or framework.
+
+Palette contracts and implementation caveats were checked against the primary documentation linked in that reference on 2026-11-13. CSS mechanics use MDN and W3C specifications; contrast requirements remain in [accessibility.md](accessibility.md). Recheck current upstream values, exports, and browser support when adopting a palette or new syntax. Do not infer that the article's publication date makes every linked example or support claim current.
