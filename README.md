@@ -11,7 +11,7 @@ Reusable agent skills maintained in [prafiles/skills](https://github.com/prafile
 
 Each directory is a self-contained skill with a `SKILL.md` entrypoint. Its YAML frontmatter defines the name and when the skill applies; the body provides the workflow.
 
-The same skill directory works in both Claude and Codex. Both read `SKILL.md` and its `references/`; `agents/openai.yaml` holds Codex-only display settings, which Claude ignores. Keep the `SKILL.md` frontmatter to keys the Claude apps accept (`name`, `description`, `license`, `allowed-tools`, `metadata`, `compatibility`); an upload with any other key fails.
+The same skill directory works in both Claude and Codex. Both read `SKILL.md` and its `references/`; `agents/openai.yaml` holds Codex-only display settings, which Claude ignores. Keep the `SKILL.md` frontmatter within the [Agent Skills](https://agentskills.io) spec, using only keys the Claude apps accept (`name`, `description`, `license`, `allowed-tools`, `metadata`, `compatibility`); an upload with any other key, such as Claude Code's `argument-hint`, fails. Put agent-specific settings in separate files instead.
 
 ## Install as a plugin
 
@@ -43,7 +43,7 @@ Clone the repository, or use the `skills/` checkout in the prafiles `repo` works
 git clone https://github.com/prafiles/skills.git
 ```
 
-Symlink the skill directories into Claude Code's `~/.claude/skills` and into `~/.agents/skills`, the user skills directory Codex reads. Edits in the clone then take effect without reinstalling, and the skills keep their short names, such as `/design-review` in Claude Code and `$design-review` in Codex. From the repository root:
+Symlink the skill directories into Claude Code's `~/.claude/skills` and into `~/.agents/skills`, the user skills directory Codex reads. Symlinks let a `git pull` update every installed skill, and the skills keep their short names, such as `/design-review` in Claude Code and `$design-review` in Codex. To scope a skill to one project instead of all of them, link it into that project's `.claude/skills` directory. From the repository root:
 
 ```sh
 for dir in "$HOME/.claude/skills" "$HOME/.agents/skills"; do
@@ -60,7 +60,7 @@ done
 
 The loop leaves an existing destination untouched and reports it. Older Codex releases read `${CODEX_HOME:-$HOME/.codex}/skills` instead; current releases read both. Invoke a skill by name, such as `$api-performance-plan` in Codex or `/api-performance-plan` in Claude Code, or let the agent select it when its description matches the task.
 
-For the Claude apps (claude.ai and Claude Desktop), zip a skill directory and upload it from the Skills section of Claude's settings:
+Cowork and Claude Code cloud sessions don't read `~/.claude/skills`. For the Claude apps (claude.ai and Claude Desktop), zip a skill directory and upload it from the Skills section of Claude's settings:
 
 ```sh
 zip -r design-review.zip design-review
